@@ -2,6 +2,8 @@
 
 一个以 **three.js** 程序化重建校园的 3D 交互网页。
 
+在线体验：https://37k3q8lc67tacqdv2nh.traesite.cn/
+
 ## 运行
 
 ```bash
